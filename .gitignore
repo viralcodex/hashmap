@@ -1,0 +1,23 @@
+# Java build outputs
+*.class
+*.jar
+*.war
+*.ear
+
+# IDE folders
+.vscode/
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+
+# Logs
+*.log
+
+# Local benchmark output artifacts
+bench_run_*.txt
+
+# Temporary files
+*.tmp
+*.swp
